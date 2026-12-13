@@ -1,0 +1,620 @@
+
+
+/* dark overlay */
+.ai-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+/* modal box */
+.ai-modal {
+  width: 500px;
+  max-width: 90%;
+  background: #1e1e2f;
+  color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+  animation: pop 0.2s ease-in-out;
+}
+
+@keyframes pop {
+  from { transform: scale(0.9); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* header */
+.ai-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  background: #2a2a40;
+}
+
+.ai-header button {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* body */
+.ai-body {
+  padding: 15px;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.ai-text {
+  white-space: pre-wrap;
+  font-family: inherit;
+}
+
+/* loading */
+.ai-loading {
+  color: #00d4ff;
+  font-weight: bold;
+}
+
+
+
+.favorites-page{
+  min-height:100vh;
+  background:#f5f7fb;   /* clean light background */
+  color:#1e1e1e;
+}
+
+/* HEADER */
+.header{
+  text-align:center;
+  margin-bottom:40px;
+}
+
+.header h1{
+  font-size:3rem;
+  font-weight:800;
+  letter-spacing:1px;
+  color:#111;
+}
+
+.header p{
+  color:#555;
+  font-size:18px;
+}
+
+/* MAIN ROW */
+.main-row{
+  border-radius:20px;
+  overflow:hidden;
+}
+
+/* COLUMN DIVIDER */
+.column-divider{
+  position:relative;
+}
+
+/* subtle divider line */
+.column-divider::after{
+  content:"";
+  position:absolute;
+  top:20px;
+  right:0;
+  width:1px;
+  height:calc(100% - 40px);
+  background:#d0d7de;   /* soft gray line */
+}
+
+/* remove divider on last column */
+.column-divider:last-child::after{
+  display:none;
+}
+
+/* CATEGORY BOX */
+.category-box{
+  padding:20px;
+  min-height:600px;
+  background:#ffffff;
+  border-radius:16px;
+  box-shadow:0 4px 15px rgba(0,0,0,0.05);
+}
+
+/* TITLE */
+.title{
+  text-align:center;
+  font-weight:700;
+  margin-bottom:20px;
+  padding-bottom:10px;
+  position:relative;
+  color:#222;
+}
+
+/* simple underline */
+.title::after{
+  content:"";
+  position:absolute;
+  bottom:0;
+  left:50%;
+  transform:translateX(-50%);
+  width:60%;
+  height:2px;
+  background:#4f46e5; /* nice blue accent */
+  border-radius:10px;
+}
+
+/* CARD ITEM */
+.card-item{
+  background:#f9fafb;
+  border:1px solid #e5e7eb;
+  border-radius:12px;
+  padding:15px;
+  margin-bottom:15px;
+  text-align:center;
+  transition:0.25s;
+}
+
+.card-item:hover{
+  transform:translateY(-4px);
+  box-shadow:0 6px 15px rgba(0,0,0,0.08);
+}
+
+/* ICON */
+.icon{
+  font-size:28px;
+  margin-bottom:8px;
+}
+
+/* REMOVE BUTTON */
+.remove-btn{
+  margin-top:10px;
+  width:100%;
+  padding:8px;
+  border:none;
+  border-radius:20px;
+  background:#ef4444;
+  color:white;
+  font-weight:600;
+  transition:0.3s;
+}
+
+.remove-btn:hover{
+  background:#dc2626;
+  transform:scale(1.03);
+}
+
+/* EMPTY STATE */
+.empty{
+  text-align:center;
+  color:#888;
+  margin-top:40px;
+}
+
+/* RESPONSIVE FIX */
+@media(max-width:991px){
+  .column-divider::after{
+    display:none;
+  }
+
+  .category-box{
+    min-height:auto;
+    margin-bottom:20px;
+  }
+}
+
+
+/* Hide scroll bar */
+* {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+}
+
+/*nasa land page*/
+.space-home {
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+
+  background-image:
+    linear-gradient(
+      rgba(242, 252, 224, 0.16),
+      rgba(0, 0, 0, 0.07)
+    ),
+    url("/nasa_exp.avif");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  display: flex;
+  align-items: center;
+}
+
+.space-container {
+  padding-top: 0px;
+  padding-bottom: 60px;
+}
+
+/* Header */
+.space-header {
+  margin-bottom: 52px;
+}
+
+.space-header h1 {
+  color: #ffffffff;
+  letter-spacing: -1px;
+  margin-bottom: 16px;
+}
+
+.space-subtitle {
+  color: #ecfeffff;
+  font-size: 20px;
+  font-weight: bold;
+  font-style: italic;
+  line-height: 1.8;
+  margin-bottom: 0;
+}
+
+/* Cards */
+.space-cards {
+  align-items: stretch;
+}
+
+.space-card {
+  border: 1px solid rgba(39, 228, 171, 0.59);
+  border-radius: 15px;
+  background: linear-gradient(135deg, #e9ffe4af 0%, #b8ecf5b3 50%, #cac7feaa 100%);
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.10);
+  overflow: hidden;
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.space-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 30px rgba(15, 23, 42, 0.15);
+}
+
+.space-card .card-body {
+  padding: 28px 22px 30px;
+}
+
+/* Icon */
+.space-icon {
+  width: 106px;
+  height: 106px;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: #c0ffe9eb;
+  color: #2875ed;
+  font-size: 44px;
+}
+
+/* Card Text */
+.space-card-title {
+  color: #203300ff;
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.space-description {
+  color: #2c2c2cff;
+  font-size: 16px;
+  line-height: 1.65;
+  margin-bottom: 20px;
+}
+
+/* Explore Button */
+.space-button {
+  min-width: 136px;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 50px;
+
+  background-color: #7d28edff;
+  font-size: 15px;
+  font-weight: 600;
+  color: #ffffffff;
+  transition: background-color 0.2s ease;
+  text-decoration: none;
+}
+
+.space-button:hover {
+  background-color: #175ac5;
+}
+
+/* Tablet and Mobile */
+@media (max-width: 991.98px) {
+  .space-container {
+    padding-top: 45px;
+    padding-bottom: 45px;
+  }
+
+  .space-header {
+    margin-bottom: 35px;
+  }
+
+  .space-icon {
+    width: 90px;
+    height: 90px;
+    font-size: 38px;
+  }
+
+  .space-card .card-body {
+    padding: 25px 20px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .space-home {
+    background-attachment: scroll;
+  }
+
+  .space-container {
+    padding-top: 35px;
+    padding-bottom: 35px;
+  }
+
+  .space-header h1 {
+    font-size: 2.1rem;
+  }
+
+  .space-subtitle {
+    font-size: 16px;
+  }
+
+  .space-card .card-body {
+    padding: 28px 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .space-card,
+  .space-button {
+    transition: none;
+  }
+
+  .space-card:hover {
+    transform: none;
+  }
+}
+
+/* home page button*/
+.explore-btn {
+  display: inline-block;
+  padding: 10px 24px;
+  background-color: #520e74ff;
+  color: white;
+  border: 1px solid #0f0c4dff;
+  border-radius: 50px;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.explore-btn:hover {
+  background-color: #863dfaff;
+  color: white;
+  border-color: #49149cff;
+}
+
+/*isro bg*/
+
+.isro-home {
+  min-height: 100vh;
+  padding: 30px;
+
+  background:
+    linear-gradient(
+      rgba(0, 0, 0, 0.36),
+      rgba(25, 47, 77, 0.52)
+    ),
+    url("/isro_exp.avif");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  /* Avoid fixed background */
+  background-attachment: scroll;
+}
+
+/* Cards */
+.isro-home .card {
+  background: #ffffff;
+  border-radius: 16px;
+  transition: transform 0.2s ease;
+}
+
+.isro-home .card:hover {
+  transform: translateY(-4px);
+}
+
+
+.hero-highlight {
+  color: #55d6ff;
+}
+
+.hero-description {
+  max-width: 650px;
+  line-height: 1.7;
+}
+
+.hero-line {
+  width: 90px;
+  height: 4px;
+  border-radius: 10px;
+  background: linear-gradient(
+    to right,
+    #0dcaf0,
+    #6f42c1
+  );
+  margin-top: 25px;
+}
+
+/* CARDS */
+.isro-card {
+  border-radius: 22px !important;
+  background: #ffffff;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.isro-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3) !important;
+}
+
+.isro-card h4 {
+  color: #17233c;
+}
+
+.isro-card p {
+  min-height: 48px;
+  line-height: 1.6;
+}
+
+.card-number {
+  font-size: 14px;
+  font-weight: bold;
+  color: #adb5bd;
+}
+
+/* ICONS */
+.isro-icon {
+  width: 65px;
+  height: 65px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 32px;
+  border-radius: 18px;
+}
+
+.icon-blue {
+  background: #e3f2ff;
+}
+
+.icon-green {
+  background: #e0f8e9;
+}
+
+.icon-orange {
+  background: #fff0d9;
+}
+
+.icon-purple {
+  background: #eee5ff;
+}
+
+.icon-pink {
+  background: #ffe4ee;
+}
+
+.icon-ai {
+  background: #e3eaff;
+}
+
+/* CARD EXPLORE TEXT */
+.card-explore {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.card-explore span {
+  font-size: 22px;
+  transition: transform 0.2s ease;
+}
+
+.isro-card:hover .card-explore span {
+  transform: translateX(6px);
+}
+
+/* AI CARD */
+.ai-card {
+  background: linear-gradient(
+    145deg,
+    #ffffff,
+    #eaf2ff
+  );
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+  .isro-hero {
+    padding-top: 20px;
+  }
+
+  .isro-hero h1 {
+    font-size: 2.4rem;
+  }
+
+  .hero-description {
+    font-size: 15px !important;
+  }
+
+  .isro-card:hover {
+    transform: none;
+  }
+}
+
+
+/* Mobile */
+@media (max-width: 768px) {
+  .isro-home {
+    padding: 15px;
+  }
+
+  .isro-home .card:hover {
+    transform: none;
+  }
+}
+
+
+
+/*APOD*/
+
+.apod-explanation {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #333;
+}
+
+.apod-explanation a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.apod-explanation a:hover {
+  text-decoration: underline;
+}
+
+.apod-explanation strong {
+  font-weight: 700;
+}
+
+
